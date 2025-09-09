@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning about myself 
 - 💞️ I’m looking to collaborate on __abhi_0709
 - 📫 How to reach me by email 
-- 😄 Pronouns: ABHI
+- 😄 Pronouns: ABHINAV
 - ⚡ Fun fact: 😊
 
 <!---
